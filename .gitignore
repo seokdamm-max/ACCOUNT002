@@ -1,0 +1,39 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 가상환경
+venv/
+.venv/
+env/
+
+# ===== 환경변수 / 시크릿 =====
+.env
+*.env
+.env.*
+!ENV_TEMPLATE.env
+
+# ===== 업로드 / 임시 =====
+uploads/
+*.log
+
+# ===== 실제 업무 데이터(루트에 놓인 참고/작업용 파일) =====
+/*.xlsx
+/*.xls
+
+# ===== Node / Next.js =====
+node_modules/
+.next/
+out/
+npm-debug.log*
+yarn-error.log*
+
+# ===== IDE / OS =====
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

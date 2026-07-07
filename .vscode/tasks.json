@@ -1,0 +1,35 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "🐳 Docker 인프라 실행 (PostgreSQL + Redis)",
+      "type": "shell",
+      "command": "docker compose up -d",
+      "options": { "cwd": "${workspaceFolder}" }
+    },
+    {
+      "label": "📦 백엔드 패키지 설치",
+      "type": "shell",
+      "command": "venv\\Scripts\\python -m pip install -r requirements.txt",
+      "options": { "cwd": "${workspaceFolder}/backend" }
+    },
+    {
+      "label": "🗄️ DB 마이그레이션 실행",
+      "type": "shell",
+      "command": "venv\\Scripts\\alembic upgrade head",
+      "options": { "cwd": "${workspaceFolder}/backend" }
+    },
+    {
+      "label": "🚀 백엔드 서버 실행",
+      "type": "shell",
+      "command": "venv\\Scripts\\uvicorn main:app --reload --port 8000",
+      "options": { "cwd": "${workspaceFolder}/backend" }
+    },
+    {
+      "label": "🧪 백엔드 테스트",
+      "type": "shell",
+      "command": "venv\\Scripts\\pytest tests/ -v --cov",
+      "options": { "cwd": "${workspaceFolder}/backend" }
+    }
+  ]
+}

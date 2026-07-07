@@ -1,0 +1,23 @@
+# AccAgent Frontend (placeholder)
+
+> Sprint 1 Task 1-1 단계에서는 **폴더만** 생성되어 있습니다.
+> Next.js 14 full 스캐폴딩은 다음 단계에서 진행합니다.
+
+## 다음 단계 — Next.js 14 생성
+
+이 `frontend/` 폴더에서 아래 명령으로 스캐폴딩합니다:
+
+```bash
+npx create-next-app@latest . --typescript --tailwind --app --eslint --src-dir=false --import-alias="@/*"
+```
+
+### 예정 스택 (DEV_SPEC 4장)
+- Next.js 14 (App Router) + TypeScript 5.3
+- Tailwind CSS 3.4
+- Zustand 4.5 + TanStack Query 5
+- React Hook Form 7 + Zod 3
+- Recharts / React Dropzone / TanStack Table / date-fns
+
+### 백엔드 연동
+- API 베이스: `http://localhost:8000/api/v1`
+- 헬스체크: `GET /api/v1/health`
